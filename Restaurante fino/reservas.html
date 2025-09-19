@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reservas - Las Delicias del Campo</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Restaurante Las Delicias del Campo</div>
+    <nav>
+        <a href="index.html" class="active">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="reservas.html" class="active">Reservas</a>
+    <a href="contactos.html" class="active">Contactos</a>
+    </nav>>
+  </header>
+
+  <main class="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <h1>Reservar Mesa</h1>
+        <p>Elige fecha y hora — ¡te esperamos!</p>
+      </div>
+      <aside></aside>
+    </div>
+  </main>
+
+  <section class="reservas-section">
+    <div class="form-container">
+      <div class="glass-card">
+        <form class="reservation-form" id="resForm">
+          <div class="form-legend">Reservar mesa</div>
+          <input type="text" name="nombre" placeholder="Tu nombre completo" required>
+          <input type="email" name="correo" placeholder="Tu correo" required>
+          <input type="tel" name="telefono" placeholder="Tu teléfono" required>
+          <div style="display:flex;gap:10px;">
+            <input type="date" name="fecha" required style="flex:1;">
+            <input type="time" name="hora" required style="flex:1;">
+          </div>
+          <input type="number" name="personas" placeholder="Número de personas" min="1" max="20" required>
+          <textarea name="mensaje" placeholder="Mensaje adicional (ej. alergias, ocasión)"></textarea>
+          <button type="submit" class="btn-reservar">Reservar</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Restaurante Las Delicias del Campo. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+   
+    document.getElementById('resForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Gracias — tu reserva ha sido enviada (simulación). Nos pondremos en contacto contigo.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
